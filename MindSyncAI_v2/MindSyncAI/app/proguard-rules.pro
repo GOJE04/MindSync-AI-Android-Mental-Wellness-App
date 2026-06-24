@@ -1,0 +1,3 @@
+-keep class com.mindsyncai.data.db.** { *; }
+-keepclassmembers class * extends androidx.room.RoomDatabase { *; }
+-dontwarn kotlinx.coroutines.**
